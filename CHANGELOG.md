@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.2](https://github.com/gufranco/shiwake/compare/v1.3.1...v1.3.2) (2026-12-17)
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn and semver ([0b149b7](https://github.com/gufranco/shiwake/commit/0b149b7d685d7e367668ed120c98b0e89f13eabc))
+
 ## [1.3.1](https://github.com/gufranco/shiwake/compare/v1.3.0...v1.3.1) (2026-11-04)
 
 
